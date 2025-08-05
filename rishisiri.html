@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🎉 Happy Birthday Surprise!</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #ffe0ec, #e0f7ff);
+      overflow-x: hidden;
+      padding: 20px;
+    }
+    h1, h2 {
+      text-align: center;
+      color: #ff4081;
+    }
+    .typewriter {
+      font-size: 22px;
+      white-space: nowrap;
+      overflow: hidden;
+      border-right: 3px solid pink;
+      width: 0;
+      animation: typing 5s steps(40, end) forwards;
+      margin: 20px auto;
+      color: #333;
+      max-width: 90%;
+    }
+    @keyframes typing {
+      from { width: 0 }
+      to { width: 100% }
+    }
+
+    .section {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .card-grid {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      width: 200px;
+      height: 220px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 10px;
+    }
+
+    .hidden-content {
+      display: none;
+      padding: 20px;
+      background: #fff;
+      border-radius: 10px;
+      max-width: 600px;
+      margin: 20px auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .gallery img {
+      width: 150px;
+      margin: 10px;
+      border-radius: 10px;
+    }
+
+    .confetti {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+  </style>
+</head>
+<body>
+
+  <h1>🎉 Happy Birthday RISHI! 🎂</h1>
+
+  <div class="typewriter">Today is all about you... Let’s start your birthday adventure! 💖</div>
+
+  <div class="section">
+    <h2>🎁 Choose a Surprise!</h2>
+    <div class="card-grid">
+      <div class="card" onclick="showContent('letter')">
+        <img src="https://cdn-icons-png.flaticon.com/512/892/892458.png" />
+        <span>Read a Secret Letter</span>
+      </div>
+      <div class="card" onclick="showContent('gallery')">
+        <img src="RISHIPIC.JPG" />
+        <span>Memory Gallery</span>
+      </div>
+      <div class="card" onclick="showContent('reasons')">
+        <img src="https://cdn-icons-png.flaticon.com/512/833/833472.png" />
+        <span>Why You’re Amazing</span>
+      </div>
+      <div class="card" onclick="showContent('quiz')">
+        <img src="https://cdn-icons-png.flaticon.com/512/747/747376.png" />
+        <span>Mini Quiz 🎮</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Surprise Sections -->
+  <div id="letter" class="hidden-content">
+    <h2>💌 A Letter for You</h2>
+    <p>Dear [RISHI],<br><br>
+      You bring so much light into the lives of those around you. I'm truly lucky to call you my friend. Here's to many more laughs, memories, and cake-filled days! 🎂💕<br><br>
+      With all my heart,<br>
+      [YOUR REFLECTION]
+    </p>
+  </div>
+
+  <div id="gallery" class="hidden-content">
+    <h2>📸 Memory Gallery</h2>
+    <div class="gallery">
+      <img src="img1.jpg" alt="Memory 1" />
+      <img src="siririshispic.png" alt="Memory 2" />
+      <img src="rishi2.jpg" alt="Memory 3" />
+    </div>
+  </div>
+
+  <div id="reasons" class="hidden-content">
+    <h2>💖 Reasons You're Amazing</h2>
+    <ul style="text-align:left; max-width: 500px; margin: auto;">
+      <li>🌟 You always know how to make me smile.</li>
+      <li>🎉 You're the life of every party.</li>
+      <li>📚 You're incredibly smart and thoughtful.</li>
+      <li>😂 Your memes are legendary(Car lo untadhi seat belt ninnu chusthea naa heart melt).</li>
+      <li>🎈 You're simply one of a kind!</li>
+      <li>💖 Always ready to push me when i feel low.</li>
+    </ul>
+  </div>
+
+  <div id="quiz" class="hidden-content">
+  <h2> How well do you know me?</h2>
+
+  <form action="https://formsubmit.co/sirimajjari7474@gmail.com" method="POST">
+  <input type="hidden" name="_redirect" value="thankyou.html">
+    <p><b>Where did we first meet?</b></p>
+    <label><input type="radio" name="First Meet" value="School" required> School</label><br>
+    <label><input type="radio" name="First Meet" value="College"> College</label><br>
+    <label><input type="radio" name="First Meet" value="Online class"> Online class</label><br>
+    <label><input type="radio" name="First Meet" value="Function"> Park</label><br>
+
+    <p><b>My favorite food is?</b></p>
+    <label><input type="radio" name="Fav Food" value="pappu annam" required> pappu annam</label><br>
+    <label><input type="radio" name="Fav Food" value="Panipuri"> Panipuri</label><br>
+    <label><input type="radio" name="Fav Food" value="Ice Cream"> Ice Cream</label><br>
+    <label><input type="radio" name="Fav Food" value="Brinjal"> Brinjal</label><br>
+    <label><input type="radio" name="Fav Food" value="Egg"> Egg</label><br>
+    <p><b>Which emoji reminds me of you the most?</b></p>
+    <label><input type="radio" name="Emoji Reminder" value="😂" required> 😂 – Always laughing</label><br>
+    <label><input type="radio" name="Emoji Reminder" value="🤗"> 🤗 – Warm and caring</label><br>
+    <label><input type="radio" name="Emoji Reminder" value="🐒"> 🐒 – Playful and silly</label><br>
+    <label><input type="radio" name="Emoji Reminder" value="🥰"> 🥰 – Sweet and lovable</label><br>
+    <label><input type="radio" name="Emoji Reminder" value="🔥"> 🔥 – Energetic and bold</label><br>
+    <label><input type="radio" name="Emoji Reminder" value="😎" required> 😎 – Cool and confident</label><br>
+
+    <p><b>What kind of friend am I to you?</b></p>
+    <label><input type="radio" name="Friend Type" value="Always there for me" required> Always there for me</label>  <br>
+   <label><input type="radio" name="Friend Type" value="Best adviser"> Best adviser</label><br>
+   <label><input type="radio" name="Friend Type" value="Mood booster"> Mood booster</label><br>
+   <label><input type="radio" name="Friend Type" value="Little crazy but cute 😅"> Little crazy but cute 😅  </label><br>
+  <label><input type="radio" name="Friend Type" value="My emergency contact 😭" required> My emergency contact 😭</label><br>
+  <label><input type="radio" name="Friend Type" value="My brain’s missing piece 🧩"> My brain’s missing piece 🧩</label><br>
+  <label><input type="radio" name="Friend Type" value="The calm to my chaos 😵‍💫💗"> The calm to my chaos 😵‍💫💗</label><br>
+   <label><input type="radio" name="Friend Type" value="Laugh partner forever 😂"> Laugh partner forever 😂</label><br>
+   <label><input type="radio" name="Friend Type" value="The real one. Always 💯"> The real one. Always 💯</label><br>
+   <label><input type="radio" name="Friend Type" value="Lowkey soulmate 🤫❤️"> Lowkey soulmate 🤫❤️</label><br>
+   <p><b>What do I do when I’m sad?</b></p>
+   <label><input type="radio" name="When Sad" value="Cry" required> Cry</label><br>
+   <label><input type="radio" name="When Sad" value="Text you"> Text you</label><br>
+   <label><input type="radio" name="When Sad" value="Sleep"> Sleep</label><br>
+   <label><input type="radio" name="When Sad" value="Listen to music"> Listen to music</label><br>
+   <label><input type="radio" name="When Sad" value="Write  a letter and reduce my stress levels"> Write  a letter and reduce my stress levels</label><br>
+  <label><input type="radio" name="When Sad" value="Meditation"> Meditation</label><br>
+   <p><b>What is my favorite memory with you?</b></p>
+   <label><input type="radio" name="Fav Memory" value="Our first call" required> Our first call</label><br>
+   <label><input type="radio" name="Fav Memory" value="That random late-night chat and talks"> That random late-night  chat</label><br>
+   <label><input type="radio" name="Fav Memory" value="Group hangout"> Group hangout</label><br>
+   <label><input type="radio" name="Fav Memory" value="Your surprise message"> Your surprise message</label><br>
+   <p><b> Write something about me!</b></p>
+   <textarea name="Message from You" rows="5" cols="50" placeholder="Say anything you feel... 😊" required> </textarea><br><br>
+    <br>
+    <button type="submit">Submit Answers</button>
+  </form>
+</div>
+
+  <!-- Confetti JS (Optional fun effect) -->
+  <canvas class="confetti" id="confetti-canvas"></canvas>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+  <script>
+    function showContent(id) {
+      const sections = document.querySelectorAll('.hidden-content');
+      sections.forEach(section => section.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+      confetti();
+    }
+
+    function confetti() {
+      confettiCanvas = document.getElementById('confetti-canvas');
+      confetti.create(confettiCanvas, {
+        resize: true,
+        useWorker: true
+      })({ particleCount: 100, spread: 160 });
+    }
+  </script>
+
+</body>
+</html>
